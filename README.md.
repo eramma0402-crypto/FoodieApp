@@ -1,0 +1,11 @@
+# FoodieApp
+
+A React Native recipe application built with Expo.
+
+Features:
+- 12 recipe categories
+- Recipe details
+- Favorites
+- Add, edit and delete recipes
+- Image upload
+- Local data storage
